@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import Table from './Table.jsx'
 
 export default function LandingHero () {
 
@@ -117,6 +118,71 @@ export default function LandingHero () {
           <div className='btn btn-primary'>Odoslať</div>
             
         </div>
+      </section>
+      <section id='table' className='py-8 md:py-24 px-4 bg-base-100 flex items-center justify-center'>
+        <Table />
+      </section>
+      <section id='price' className='py-8 md:py-24 px-4 flex flex-col items-center bg-base-200'>
+        <h2 className='text-xl font-display font-bold text-center'>
+          <span>Jedna jasná cena. </span>
+          <span className='text-primary'>Zaplatí sa z prvej zákazky.</span>
+        </h2> 
+        <p className='text-xs text-secondary text-center mb-8'>Žiadne zložité tarify ani skryté poplatky.</p>
+        <div className='card bg-base-100 w-fit'>
+          <div className='card-body space-y-4'>
+            <span className='badge badge-primary badge-xs'>Jeden jednoduchý balík</span>
+            <div id='price-box' className='flex flex-row justify-between items-center'>
+              <span className='text-3xl font-bold'>Cena</span>
+              <span className='text-primary text-xl font-bold'>17€/mes.</span>
+            </div>
+            <ul className='text-primary text-xs flex flex-col gap-2' >
+              <li>✓ Okamžité odoslanie SMS pri zmeškanom hovore</li>
+              <li>✓ Mini-formulár s popisom a fotkou zákazky</li>
+              <li>✓ Funguje na iPhone aj Androide (bez appky)</li>
+              <li>✓ Nastavenie za 2 minúty cez kód **61*</li>
+            </ul>
+            <Link to='#' className='btn btn-primary'>Aktivovať za 17€ mesačne</Link>
+            <p className='text-[10px] text-secondary text-center'>Bez viazanosti · Zrušíte kedykoľvek</p>
+          </div>
+        </div>
+      </section>
+      <section id='faq' className='py-8 md:py-24 px-2 bg-base-100 flex flex-col items-center gap-4'>
+        <h2 className='text-xl font-bold font-display text-primary'>Často kladené otázky</h2>
+        <div className='flex flex-col gap-2 items-center w-full'>
+          <div className='collapse bg-base-100 border border-base-300'>
+            <input type='checkbox' />
+            <div className='collapse-title font-semibold'>Presmerujú sa mi všetky hovory, alebo len tie zmeškané?</div>
+            <div className='collapse-content text-sm'>Presmerujú sa iba hovory, ktoré nezdvihnete (alebo keď ste mimo signálu). Ak hovor zdvihnete normálne, nič sa nedeje.</div>
+          </div>
+
+          <div className='collapse bg-base-100 border border-base-300'>
+            <input type='checkbox' />
+            <div className='collapse-title font-semibold'>Musím si do mobilu inštalovať nejakú aplikáciu?</div>
+            <div className='collapse-content text-sm'>Nie. Služba funguje čisto cez sieť operátora na iPhone aj Androide.</div>
+          </div>
+
+
+          <div className='collapse bg-base-100 border border-base-300'>
+            <input type='checkbox' />
+            <div className='collapse-title font-semibold'>Ako to zapnem a ako to kedykoľvek vypnem?</div>
+            <div className='collapse-content text-sm'>Zapnete vytočením jedného kódu (**61*...# - záleží od vášho operátora). Vypnete kedykoľvek vytočením ##61# — za 2 sekundy je všetko späť.</div>
+          </div>
+
+
+          <div className='collapse bg-base-100 border border-base-300'>
+            <input type='checkbox' />
+            <div className='collapse-title font-semibold'>Platím niečo operátorovi za presmerovanie?</div>
+            <div className='collapse-content text-sm'>Podmienené presmerovanie na slovenské číslo je u väčšiny paušálov v cene minút; presné podmienky závisia od vášho operátora.</div>
+          </div>
+        </div>
+      </section>
+      <section id='cta' className='py-8 md:py-24 px-4 bg-base-200 flex flex-col items-center justify-center gap-4'>
+        <h2 className='font-bold text-center font-display text-2xl'>
+          <span>Nestrácajte zákazky, </span>
+          <span className='text-primary'>keď máte plné ruky práce.</span>
+        </h2>
+        <p className='text-xs text-secondary'>Nastavíte za 2 minúty. Funguje na iPhone aj Androide bez inštalácie appky.</p>
+        <Link to='#' className='btn btn-lg btn-primary'>Aktivovať za 17€ mesačne.</Link>
       </section>
     </>
   )
