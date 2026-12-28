@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom'
 export default function Footer () {
 
   return (
-    <footer className='h-16 bg-neutral'>
+    <footer className='h-16 bg-neutral mt-16'>
       <div className='max-w-2xl mx-auto px-4 flex flex-col md:flex-row justify-center items-center flex-wrap md:justify-between md:items-center h-full'>
         <Link href='/' className='flex flex-row items-center justify-center font-display font-bold md:font-extrabold text-2xl'>
         <span className='text-primary'>•</span>

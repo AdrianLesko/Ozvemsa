@@ -8,7 +8,12 @@ export default function LandingHero () {
     <>
       <section id='hero' className='py-8 md:py-24 flex flex-col md:flex-row items-center md:justify-center gap-8 md:gap-2'>
         <div className='w-full flex flex-col space-y-4'>
-          <span className='badge badge-outline'>Pre živnostníkov</span>
+          <span className='badge badge-outline'>
+            <div className="inline-grid *:[grid-area:1/1]">
+              <div className="status status-primary animate-ping"></div>
+              <div className="status status-primary"></div>
+            </div>
+            Pre živnostníkov</span>
           <h1 className='text-2xl font-display font-bold'>
             <span className='text-primary'>Nezdvihnutý hovor</span><br /> neznamená stratenú zákazku.
           </h1>
@@ -128,7 +133,7 @@ export default function LandingHero () {
           <span className='text-primary'>Zaplatí sa z prvej zákazky.</span>
         </h2> 
         <p className='text-xs text-secondary text-center mb-8'>Žiadne zložité tarify ani skryté poplatky.</p>
-        <div className='card bg-base-100 w-fit'>
+        <div className='card bg-base-100 shadow-md w-fit'>
           <div className='card-body space-y-4'>
             <span className='badge badge-primary badge-xs'>Jeden jednoduchý balík</span>
             <div id='price-box' className='flex flex-row justify-between items-center'>
