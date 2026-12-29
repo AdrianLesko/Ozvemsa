@@ -1,5 +1,6 @@
 import { Form, Loading, Error } from '../components/ClientForm/ClientFormContent.jsx'
 import { useState } from 'react'
+import toast from 'react-hot-toast'
 
 const mockConfig = {
   businessName: 'Elektro Kováč',
@@ -43,7 +44,23 @@ export default function ClientFormPage () {
 
   const handleSubmit = (e) => {
     e.preventDefault()
-    console.log(formData, photos)
+    
+    const { description, name, city} = formData
+
+    if (!description.trim()) {
+      toast.error('Vyplňte popis.')
+      return
+    }
+
+    if (mockConfig?.askName && !name.trim()){
+      toast.error('Vyplňte meno')
+    }
+
+    if (mockConfig?.askCity && !city.trim()){
+      toast.error('Vyplňte mesto alebo obec')
+      return
+    }
+
     
     return
   }
