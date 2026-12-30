@@ -19,7 +19,7 @@ export default function LandingHero () {
           </h1>
           <p className='text-secondary'>Cez bezplatné presmerovanie hovoru odošleme volajúcemu servisnú SMS s mini-formulárom na popis a fotku zákazky. Vy potom zavoláte späť už pripravený.</p>
           <div className='flex flex-row items-center w-full gap-2'>
-            <Link to='#' className='btn btn-primary'>Aktivovať</Link>
+            <Link to='/auth' className='btn btn-primary'>Aktivovať</Link>
             <Link to='#' className='btn btn-outline'>Ako to funguje?</Link>
           </div> 
         </div>
@@ -146,7 +146,7 @@ export default function LandingHero () {
               <li>✓ Funguje na iPhone aj Androide (bez appky)</li>
               <li>✓ Nastavenie za 2 minúty cez kód **61*</li>
             </ul>
-            <Link to='#' className='btn btn-primary'>Aktivovať za 17€ mesačne</Link>
+            <Link to='/auth' className='btn btn-primary'>Aktivovať za 17€ mesačne</Link>
             <p className='text-[10px] text-secondary text-center'>Bez viazanosti · Zrušíte kedykoľvek</p>
           </div>
         </div>
@@ -187,7 +187,7 @@ export default function LandingHero () {
           <span className='text-primary'>keď máte plné ruky práce.</span>
         </h2>
         <p className='text-xs text-secondary'>Nastavíte za 2 minúty. Funguje na iPhone aj Androide bez inštalácie appky.</p>
-        <Link to='#' className='btn btn-lg btn-primary'>Aktivovať za 17€ mesačne.</Link>
+        <Link to='/auth' className='btn btn-lg btn-primary'>Aktivovať za 17€ mesačne.</Link>
       </section>
     </>
   )

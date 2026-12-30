@@ -14,7 +14,7 @@ export default function Header () {
           <Link to='#' className='btn btn-ghost btn-sm'>Cenník</Link>
           <Link to='#' className='btn btn-ghost btn-sm'>FaQ</Link>
         </nav>
-        <Link to='#' className='btn btn-primary btn-sm'>Aktivovať</Link>
+        <Link to='/auth' className='btn btn-primary btn-sm'>Aktivovať</Link>
       </div>
     </header>
   )
