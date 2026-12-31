@@ -6,13 +6,24 @@ export default function AuthPage () {
   const [showPass, setShowPass] = useState(false)
 
   return (
-    <div className='w-full min-h-dvh bg-base-200 flex justify-center items-center p-0 md:p-10'>
+    <div className='w-full min-h-dvh  bg-linear-to-br from-primary  to-blue-950 md:bg-none md:bg-base-200 flex flex-col justify-center items-center p-4 md:p-10'>
+      <div className='md:hidden flex flex-col justify-center items-center w-full gap-2 mb-2'>
+        <span className='font-sans font-semibold text-xs text-center text-base-100/80'>Kým máte plné ruky práce, zákazník vám sám pošle...</span>
+        <span className='relative text-rotate text-xl font-display text-sky-200 font-extrabold'>
+          <span className='justify-items-center'>
+            <span>Fotku problému vopred</span>
+            <span>Kde presne býva</span>
+            <span>Čo treba opraviť</span>
+            <span>Dopyt, ktorý neutiekol</span>
+          </span>
+        </span>
+        </div>
       {/* content-card */}
       <main className='
-        min-h-dvh md:min-h-150 
-        w-full max-w-4xl 
+        md:min-h-150 
+        w-full max-w-md md:max-w-4xl
         grid grid-cols-1 md:grid-cols-2 
-        rounded-none md:rounded-xl 
+        rounded-md md:rounded-xl 
         bg-base-100
         p-4
         shadow-xl
@@ -24,8 +35,8 @@ export default function AuthPage () {
             <div id='gradient-content' className='flex flex-col w-full'>
               <h1 className='text-2xl font-display font-bold text-base-100 text-center'>Vitajte v OzvemSa</h1>
             </div>
-            <div className='flex-1 flex flex-col justify-center items-center w-full gap-4'>
 
+            <div className='flex-1 flex flex-col justify-center items-center w-full gap-4'>
               <span className='font-sans font-semibold text-sm text-center text-base-100/80'>Kým máte plné ruky práce, zákazník vám sám pošle...</span>
               <span className='relative text-rotate text-3xl font-display text-sky-200 font-extrabold'>
                 <span className='justify-items-center'>
@@ -54,12 +65,12 @@ export default function AuthPage () {
             <form className='flex-1 flex flex-col justify-center items-center'>
               <fieldset className={`${mode === 'login' && 'hidden'} fieldset w-full`}>
                 <label className='label'>Meno alebo názov firmy</label>
-                <input type='text' className='input w-full' />
+                <input type='text' className='input w-full text-base placeholder:text-xs' placeholder='Zadajte Vaše meno'/>
               </fieldset>
 
               <fieldset className='fieldset w-full'>
                 <label className='label'>Email</label>
-                <input type='email' className='input w-full' />
+                <input type='email' className='input w-full text-base placeholder:text-xs ' placeholder='email@example.sk' />
               </fieldset>
 
               <fieldset className='fieldset w-full'>
@@ -67,24 +78,11 @@ export default function AuthPage () {
                 <input type={showPass ? 'text' : 'password'} className='input w-full' />
                 <div className='flex items-center justify-between w-full'>
                   <label className='label text-xs'><input type='checkbox' className='checkbox-sm' checked={Boolean(showPass)} onChange={() => setShowPass(prev => !prev)} />Zobraziť heslo</label>
+                  <a href='#' className={`text-xs text-primary ${mode === 'register' && 'hidden'}`}>Zabudnuté heslo</a>
                 </div>
               </fieldset>
 
-              <div className='md:hidden w-full bg-base-200 rounded-md p-2 mt-auto'>
-                <div className='flex-1 flex flex-col justify-center items-center w-full gap-2'>
-                  <span className='font-sans font-normal text-xs text-center text-primary/80'>Kým máte plné ruky práce, zákazník vám sám pošle...</span>
-                  <span className='relative text-rotate text-xl font-display text-sky-200 font-extrabold'>
-                    <span className='justify-items-center'>
-                      <span>Fotku problému vopred</span>
-                      <span>Kde presne býva</span>
-                      <span>Čo treba opraviť</span>
-                      <span>Dopyt, ktorý neutiekol</span>
-                    </span>
-                  </span>
-                </div> 
-              </div>
-
-              <div className='flex flex-col items-center mt-auto'>
+              <div className='w-full flex flex-col items-center pt-4 mt-auto'>
                 <button type='submit' className='btn btn-primary w-full'>{mode === 'login' ? 'Prihlásiť' : 'Registrovať'}</button>
                 <div className='divider my-0'></div>
                 <button type='button' className='btn bg-white text-black border-[#e5e5e5] w-full'>
@@ -95,6 +93,7 @@ export default function AuthPage () {
             </form>
           </div>
       </main>
+      <p className='md:hidden text-center pt-4 text-xs text-sky-200 font-display font-semibold '>Už jedna zachránená zákazka vám vráti investované peniaze.</p>
     
 
     </div>
