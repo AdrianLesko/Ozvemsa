@@ -7,6 +7,7 @@ export default function AuthPage () {
 
   return (
     <div className='w-full min-h-dvh bg-base-200 flex justify-center items-center p-0 md:p-10'>
+      {/* content-card */}
       <main className='
         min-h-dvh md:min-h-150 
         w-full max-w-4xl 
@@ -16,7 +17,7 @@ export default function AuthPage () {
         p-4
         shadow-xl
         '>
-
+          {/* LEFT CARD */}
           <div className='hidden md:flex w-full rounded-md bg-linear-to-br from-primary  to-blue-950 relative overflow-hidden
           md:flex-col md:items-center p-8'>
             <div id='blur-circle' className='absolute -top-20 -right-20 w-72 h-72 rounded-full pointer-events-none bg-white/20 blur-3xl'></div>
@@ -38,16 +39,17 @@ export default function AuthPage () {
             </div> 
             <div className='text-sm text-base-100/70 text-center'><p>Už jedna zachránená zákazka vám vráti investované peniaze.</p></div>
           </div>
-
+          {/* RIGHT CARD - FORM */}
           <div className='flex flex-col p-4 md:p-12 gap-4'>
             <Link to='/' className='flex flex-row items-center font-display font-bold md:font-extrabold text-2xl'>
               <span className='text-primary'>•</span>
               <span>Ozvem</span>
               <span className='text-primary'>Sa</span>
             </Link>
-            <div id='switcher' className='flex justify-center p-1 bg-base-200 rounded-sm'>
-              <button className={`flex-1 btn btn-sm ${mode === 'register' ? 'btn-primary' : 'btn-ghost'}`} onClick={e => setMode('register')}>Registrácia</button>
-              <button className={`flex-1 btn btn-sm ${mode === 'login' ? 'btn-primary' : 'btn-ghost'}`} onClick={e => setMode('login')}>Prihlásenie</button>
+            <div id='switcher' className='flex justify-center p-1 bg-base-200 rounded-sm relative'>
+              <div className={`absolute top-1 bottom-1 left-1 w-[calc(50%-0.25rem)] bg-primary rounded-sm transition-transform duration-100 ease-out ${mode === 'login' ? 'translate-x-full' : 'translate-x-0'}`}></div>
+              <button className={`flex-1 btn btn-sm relative z-10 bg-transparent shadow-none border-none ${mode === 'register' ? 'text-primary-content' : 'text-base-content'} transition-colors duration-300`} onClick={e => setMode('register')}>Registrácia</button>
+              <button className={`flex-1 btn btn-sm relative z-10 bg-transparent shadow-none border-none ${mode === 'login' ? 'text-primary-content' : 'text-base-content'} transition-colors duration-300`} onClick={e => setMode('login')}>Prihlásenie</button>
             </div>
             <form className='flex-1 flex flex-col justify-center items-center'>
               <fieldset className={`${mode === 'login' && 'hidden'} fieldset w-full`}>
